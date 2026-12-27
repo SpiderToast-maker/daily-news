@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; manifest-src 'self'">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-title" content="News">
+<link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png"><link rel="manifest" href="manifest.webmanifest">
+<title>News 2026-12-27</title>
+<style>
+:root{color-scheme:light dark;--bg:#f7f8fa;--text:#16181d;--soft:#667080;--link:#1559c7}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1117;--text:#e8ebf0;--soft:#95a0b2;--link:#7db2ff}}
+body{margin:0 auto;max-width:42rem;padding:max(1.25rem,env(safe-area-inset-top)) 1rem 3rem;background:var(--bg);color:var(--text);
+ font:17px/1.55 -apple-system,"Segoe UI",sans-serif;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
+h1{font-size:1.55rem;line-height:1.2;margin:.5rem 0}
+h2{font-size:1.2rem;margin:2.2rem 0 .8rem}
+h3{font-size:1.08rem;line-height:1.35;margin:1.8rem 0 .3rem}
+p{margin:.45rem 0}a{color:var(--link);text-decoration:none}em{color:var(--soft);font-style:normal}
+</style></head>
+<body>
+<h1>Morning briefing, 2026-12-27</h1>
+<p>10 items, 5 GitHub repos. Summaries by Qwen4, on this laptop.</p>
+<h2>GitHub repos</h2>
+<h3>1. <a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a></h3>
+<p>★ 20,722 (+2,691 this week) · Python</p>
+<p>Horizon is a Python tool that aggregates news from sources like Hacker News, Reddit, RSS feeds, GitHub, and Google News, then uses AI to generate daily briefings in English and Chinese. It matters for developers because it offers a profile-driven pipeline where you define editorial rules in Markdown rather than code, and it can deliver results to GitHub Pages, email, WeChat, or webhooks, making it a practical self-hosted alternative to commercial news aggregation services.</p>
+<h3>2. <a href="https://github.com/Panniantong/Agent-Reach">Panniantong/Agent-Reach</a></h3>
+<p>★ 126,302 (+1,925 today) · Python</p>
+<p>Agent-Reach is a Python CLI tool that lets AI agents read and search across Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu, and other platforms without paying for API access. It integrates with coding agents like Claude Code, Cursor, and Codex, giving them access to content behind logins and on Chinese platforms that standard web search typically misses. A hosted cloud version is also available for users who prefer not to run it locally or want access to additional platforms like TikTok and WeChat.</p>
+<h3>3. <a href="https://github.com/opendatalab/MinerU">opendatalab/MinerU</a></h3>
+<p>★ 86,979 (+962 today) · Python</p>
+<p>MinerU is a Python tool that converts complex PDFs, scanned images, and Office documents into AI-ready Markdown or structured JSON, extracting text, tables, formulas, and figures with page-level citations. The latest release, version 4.5, adds support for ultra-tall and foldout documents, automatic skew correction, and roughly 3x GPU speedup over the previous version while cutting the core package size significantly. It integrates with AI agents through a CLI and skill system, letting them read long documents in sections and cite original pages.</p>
+<h3>4. <a href="https://github.com/future-agi/future-agi">future-agi/future-agi</a></h3>
+<p>★ 6,974 (+674 today) · Python</p>
+<p>Future AGI is an open-source, self-hostable platform for evaluating, observing, and improving LLM and AI agent applications, covering tracing, evals, simulations, datasets, a gateway, and guardrails. It provides SDKs in Python, TypeScript, Java, Go, and C#, with auto-tracing that requires no code changes to existing applications. For teams building AI agents, it offers a closed loop from capturing production traces through evaluating failures and simulating fixes to shipping improvements.</p>
+<h3>5. <a href="https://github.com/kalil0321/reverse-api-engineer">kalil0321/reverse-api-engineer</a></h3>
+<p>★ 13,716 (+6,164 this week) · Python</p>
+<p>reverse-api-engineer is a Python tool that inspects the HTTP requests behind a website's pages and generates a typed API client in the user's preferred language, then verifies it works. It runs locally alongside coding agents like Claude Code, Codex, and Cursor, which means developers can programmatically access sites that lack a public API without manually reverse-engineering endpoints themselves.</p>
+<h2>News</h2>
+<h3>6. <a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Frontier AI arrives in laptop-sized open models approximately 11 months later</a></h3>
+<p><em>Hacker News, 1134 points</em> · <a href="https://news.ycombinator.com/item?id=51062875">discussion</a></p>
+<p>Epoch AI's analysis finds that open-weight models under 40 billion parameters now trail the overall frontier by about 11 months on average, with Meta's Muse Glimmer 1.5 setting a new sub-40B record at an ECI score near Claude Opus 4.6 and Gemini 3.1 Pro. The gap is uneven across tasks: small models are only five to seven months behind on agentic coding and STEM reasoning but roughly 28 months behind on factual recall, which scales tightly with parameter count rather than training improvements. Several models can now run on a 48GB MacBook Pro with a 256,000-token context window, driven by innovations like multi-token prediction, sparse attention, and mixture-of-experts architectures.</p>
+<h3>7. <a href="https://eprint.iacr.org/2026/3595">New Collision Attacks on SHA-512 (37- and 38-step practical collisions)</a></h3>
+<p><em>Hacker News, 374 points</em> · <a href="https://news.ycombinator.com/item?id=51072633">discussion</a></p>
+<p>Paper 2026/3595: New Collision Attacks on SHA-512 Abstract SHA-512 is the 64-bit member of the NIST SHA-2 hash family (FIPS PUB 180-4). Evaluating collision resistance on step-reduced SHA-512 is essential for understanding its remaining security margin. <em>(description from the source)</em></p>
+<h3>8. <a href="https://roughlyhere.com/">Roughly Here: Finds where you are from network delay alone</a></h3>
+<p><em>Hacker News, 349 points</em> · <a href="https://news.ycombinator.com/item?id=51053815">discussion</a></p>
+<p>Roughly Here is a tool that estimates your geographic location by timing responses from public servers around the world and calculating distance based on the speed of light in fiber optic cables, without relying on GPS or IP address lookups. It demonstrates how network latency alone can reveal approximate physical location, which is relevant for anyone thinking about privacy and how easily location can be inferred from timing data.</p>
+<h3>9. <a href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root">Proxmox VE flaw lets container console users run commands as root on the host</a></h3>
+<p><em>Hacker News, 213 points</em> · <a href="https://news.ycombinator.com/item?id=51063954">discussion</a></p>
+<p>Proxmox VE released spiceterm 3.4.3 to fix CVE-2026-157312, an integer overflow in the SPICE terminal emulator that runs as root on the host, allowing anyone with console access to a single container to execute arbitrary commands on the underlying machine. The bug dates back to 2013 when a safety assertion was removed, and it scores 9.9 on CVSS 3.1. Anyone running Proxmox VE 9 should update immediately, and operators on the unsupported VE 8 branch should note that no fixed package is available for that version.</p>
+<h3>10. <a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share">Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023</a></h3>
+<p><em>Hacker News, 164 points</em> · <a href="https://news.ycombinator.com/item?id=51073598">discussion</a></p>
+<p>Epoch AI estimates that Nvidia's flagship AI chips need about 6–9% of global EUV lithography capacity in 2026, up from roughly 1% in 2023, with memory dies now accounting for over half of those exposures in newer chips like the B300 and Rubin. The analysis shows growth in EUV demand is decelerating — from 4.6× in 2024 to an estimated 72% in 2026. For anyone building on AI hardware, this illustrates how a single company's chip roadmap is consuming a rapidly expanding but still finite slice of the world's most critical semiconductor manufacturing bottleneck.</p>
+</body></html>
