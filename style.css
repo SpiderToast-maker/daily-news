@@ -1,5 +1,5 @@
 :root{color-scheme:light dark;--bg:#fff;--text:#000;--soft:#666;--line:#e2e2e2}
-@media(prefers-color-scheme:dark){:root{--bg:#000;--text:#fff;--soft:#999;--line:#262626}}
+@media(prefers-color-scheme:dark){:root{--bg:#0d0d0d;--text:#fff;--soft:#999;--line:#2a2a2a}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:4.5rem;-webkit-text-size-adjust:100%}
 body{margin:0 auto;max-width:70rem;background:var(--bg);color:var(--text);font:1rem/1.55 -apple-system,"Segoe UI",system-ui,sans-serif;overflow-wrap:anywhere;
@@ -31,6 +31,11 @@ h3 a:visited{color:var(--soft)}
 .repo img{width:36px;height:36px;border-radius:50%;filter:grayscale(1)}
 .repo .text,.repo .meta{grid-column:1/-1}
 .repo .meta{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem;font-variant-numeric:tabular-nums}
+.full{display:flex;flex-wrap:wrap;gap:0 1.4rem;margin-top:.3rem;font-size:.92rem}
+.full a{padding:.5rem 0}
+.full a:first-child{font-weight:600;text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1px}
+.full a+a{color:var(--soft)}
+.repo .full{grid-column:1/-1;margin-top:-.3rem}
 footer{margin-top:1.4rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--soft);font-size:.85rem}
 @media(min-width:60rem){
  body{padding-inline:2.5rem}
