@@ -28,7 +28,7 @@ h3 a:visited{color:var(--soft)}
 .meta a{padding:.4rem 0}
 #news h3{margin:.15rem 0 .35rem}
 .repo{display:grid;grid-template-columns:36px 1fr;gap:.5rem .8rem;align-items:center}
-.repo img{width:36px;height:36px;border-radius:50%;filter:grayscale(1)}
+.repo img{width:36px;height:36px;border-radius:50%}
 .repo .text,.repo .meta{grid-column:1/-1}
 .repo .meta{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem;font-variant-numeric:tabular-nums}
 .full{display:flex;flex-wrap:wrap;gap:0 1.4rem;margin-top:.3rem;font-size:.92rem}
