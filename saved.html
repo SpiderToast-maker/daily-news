@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; manifest-src 'self'; img-src 'self' https://github.com https://avatars.githubusercontent.com">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d0d0d" media="(prefers-color-scheme:dark)"><meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-title" content="News">
+<link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css?v=3688678576"><script src="app.js?v=1354214106" defer></script><script src="saved.js?v=1384861885" defer></script>
+<title>Saved news</title></head>
+<body>
+<header><h1>Saved</h1><nav class="days" aria-label="Other pages"><a href="./">← Today's news</a></nav></header>
+<nav class="switch" aria-label="Sections"><a href="#news">News <b class="count-news">0</b></a><a href="#repos">Repos <b class="count-repos">0</b></a></nav>
+<main>
+<section id="news"><div class="head"><h2>News <span class="count-news">0</span></h2><button type="button" class="all" hidden>Select all</button></div><div class="list"></div></section>
+<section id="repos"><div class="head"><h2>GitHub repos <span class="count-repos">0</span></h2><button type="button" class="all" hidden>Select all</button></div><div class="list"></div></section>
+</main>
+<footer><p>Saved only in this browser on this device. Make a backup file now and then.</p>
+<button type="button" id="export">Export backup</button><button type="button" id="import">Import backup</button><input type="file" id="file" accept=".json,application/json" hidden></footer>
+<div id="bar" hidden><span id="picked"></span><button type="button" id="clear">Clear</button><button type="button" id="copy">Copy</button><button type="button" id="share">Share</button></div>
+</body></html>

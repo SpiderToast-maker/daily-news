@@ -17,6 +17,8 @@ header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-be
 .switch a:hover{text-decoration:none}
 .switch a.on{color:var(--text);border-color:var(--text)}
 .switch b{font-weight:400}
+.switch a:nth-child(3){margin-left:auto}
+.days .wide{display:none}
 .note{margin:1rem 0;color:var(--soft)}
 h2{font-size:1rem;font-weight:600;padding-bottom:.7rem}
 section{padding-top:1.4rem}
@@ -32,7 +34,13 @@ h3 a:visited{color:var(--soft)}
 .repo .text,.repo .meta{grid-column:1/-1}
 .repo .meta{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem;font-variant-numeric:tabular-nums}
 .full{display:flex;flex-wrap:wrap;gap:0 1.4rem;margin-top:.3rem;font-size:.92rem}
-.full>a,summary{padding:.55rem 0}
+.full>a,.full>button,summary{padding:.55rem 0}
+button{margin:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;touch-action:manipulation}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid;outline-offset:3px}
+[hidden]{display:none!important}
+.save{min-width:3.9em;text-align:left;font-weight:600}
+.save::before{content:"\2606";display:inline-block;width:1.25em}
+.save[aria-pressed=true]::before{content:"\2605"}
 .full>a{color:var(--soft)}
 summary{width:max-content;cursor:pointer;font-weight:600;list-style:none}
 summary::-webkit-details-marker{display:none}
@@ -46,11 +54,35 @@ summary+h4{margin-top:.3rem}
 ul{margin:0;padding-left:1.1rem}
 li{margin:.35rem 0}
 li::marker{color:var(--soft)}
+.list .note{border-top:1px solid var(--line);margin:0;padding-top:1.2rem}
+.head{display:flex;justify-content:space-between;align-items:baseline}
+.head button,.saved .full>button,footer button{color:var(--soft)}
+.head button{font-size:.92rem;padding:.3rem 0}
+.saved{display:grid;grid-template-columns:auto 1fr;gap:.2rem}
+.saved .body{min-width:0}
+.pick{padding:.1rem .9rem 1rem 0;cursor:pointer}
+.pick input{width:1.25rem;height:1.25rem;margin:0;accent-color:var(--text)}
+.saved .meta{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem}
+.who{display:flex;gap:.8rem;align-items:center;margin-bottom:.4rem}
+.who img{width:36px;height:36px;border-radius:50%}
+.saved.read h3,.saved.read .body>p{color:var(--soft)}
+textarea{display:block;width:100%;margin-top:.6rem;padding:.55rem .7rem;border:1px solid var(--line);border-radius:0;background:none;color:inherit;font:inherit;line-height:1.4;resize:vertical;field-sizing:content}
+textarea::placeholder{color:var(--soft);opacity:1}
+.offscreen{position:fixed;top:0;left:-9999px;width:1px}
+footer button{padding:.6rem 1.4rem .6rem 0;font-weight:600}
+#bar,#toast{position:fixed;z-index:2;left:0;right:0;bottom:0;display:flex;align-items:center;gap:1.4rem;background:var(--bg);border-top:1px solid var(--line);
+ padding:.5rem max(1.25rem,env(safe-area-inset-right)) max(.5rem,env(safe-area-inset-bottom)) max(1.25rem,env(safe-area-inset-left))}
+#bar button,#toast button{padding:.6rem 0;font-weight:600}
+#picked{margin-right:auto;color:var(--soft)}
+#toast{z-index:3;justify-content:space-between;visibility:hidden;min-height:3.6rem}
+#toast.on{visibility:visible}
+body:has(#bar:not([hidden])){padding-bottom:6rem}
 .repo .full{grid-column:1/-1;margin-top:-.3rem}
 footer{margin-top:1.4rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--soft);font-size:.85rem}
 @media(min-width:60rem){
  body{padding-inline:2.5rem}
  .switch{display:none}
+ .days .wide{display:inline}
  header{margin:1.2rem 0 1rem}
  main{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
  section+section{margin-top:0}
